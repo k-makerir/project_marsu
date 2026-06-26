@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Открыть HTML файл в Chrome",
+            "type": "chrome",
+            "request": "launch",
+            "file": "${file}"
+        }
+    ]
+}
